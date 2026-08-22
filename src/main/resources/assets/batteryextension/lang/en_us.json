@@ -1,0 +1,10 @@
+{
+  "itemGroup.batteryextension.items": "Battery Extension Items",
+
+  "batteryextension.configuration.title": "BatteryExtension Configs",
+  "batteryextension.configuration.section.batteryextension.common.toml": "BatteryExtension Configs",
+  "batteryextension.configuration.section.batteryextension.common.toml.title": "BatteryExtension Configs",
+
+  "item.batteryextension.battery_normal": "Normal Battery"
+}
+

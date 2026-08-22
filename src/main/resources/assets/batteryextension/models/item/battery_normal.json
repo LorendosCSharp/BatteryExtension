@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "batteryextension:item/battery_normal_0"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "batteryextension:charge": 0.25
+      },
+      "model": "batteryextension:item/battery_normal_25"
+    },
+    {
+      "predicate": {
+        "batteryextension:charge": 0.50
+      },
+      "model": "batteryextension:item/battery_normal_50"
+    },
+    {
+      "predicate": {
+        "batteryextension:charge": 1.0
+      },
+      "model": "batteryextension:item/battery_normal_100"
+    }
+  ]
+}
